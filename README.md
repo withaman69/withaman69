@@ -21,6 +21,7 @@ Currently working on improving problem-solving skills, building real-world proje
 ### Languages
 
 * C++
+* C
 * JavaScript
 * HTML
 * CSS
@@ -44,7 +45,8 @@ Currently working on improving problem-solving skills, building real-world proje
 * Git
 * GitHub
 * VS Code
-* Figma
+* Postman
+*  Figma
 
 ---
 
