@@ -5,7 +5,7 @@ Civil Engineering student at NIT Goa, working at the intersection of infrastruct
 ## What I'm working on
 
 - 🏗️ **[SmartInfra GIS Platform](https://github.com/withaman69/SmartInfra-GIS)** — a full-stack infrastructure management system, currently migrating its data layer to PostGIS for real spatial querying (intersections, proximity search, spatial indexing).
-- 🧭 **Aethra** — an AI career mentor platform, MERN stack.
+- 🧠 **[Aethra](https://github.com/withaman69/aethra)** — an AI-powered career operating system for developers. MERN stack. [Live demo →](https://aethra-one.vercel.app)
 - 🌍 Contributing to open-source geospatial projects (**PostGIS**, **pgRouting**) as part of preparing for Google Summer of Code 2027.
 
 ## Stack
@@ -21,7 +21,7 @@ Civil Engineering student at NIT Goa, working at the intersection of infrastruct
 ## Find me
 
 - GitHub: [@withaman69](https://github.com/withaman69)
-https://www.linkedin.com/in/aman-kumar-singh-a5158a345/
+- LinkedIn: [aman-kumar-singh](https://www.linkedin.com/in/aman-kumar-singh-a5158a345/)
 
 ---
 
