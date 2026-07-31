@@ -1,112 +1,28 @@
-## Hi Aman here 👋
+# Hi, I'm Aman 👋
 
-A student at NIT GOA focused on building strong fundamentals in software engineering through Data Structures & Algorithms, full-stack development, and open-source contributions.
+Civil Engineering student at NIT Goa, working at the intersection of infrastructure and software — building spatial/GIS tooling and full-stack applications.
 
-Currently working on improving problem-solving skills, building real-world projects, and preparing for opportunities such as Google Summer of Code and software engineering internships.
+## What I'm working on
 
----
+- 🏗️ **[SmartInfra GIS Platform](https://github.com/withaman69/SmartInfra-GIS)** — a full-stack infrastructure management system, currently migrating its data layer to PostGIS for real spatial querying (intersections, proximity search, spatial indexing).
+- 🧭 **Aethra** — an AI career mentor platform, MERN stack.
+- 🌍 Contributing to open-source geospatial projects (**PostGIS**, **pgRouting**) as part of preparing for Google Summer of Code 2027.
 
-## Current Focus
+## Stack
 
-* Data Structures & Algorithms
-* C++ and JavaScript
-* MERN Stack Development
-* System Design Fundamentals
-* Open Source Contributions
+`TypeScript` `React` `Node.js` `PostgreSQL` `PostGIS` `Prisma` `C++`
 
----
+## Currently learning
 
-## Tech Stack
+- PostGIS spatial functions and query optimization (GiST indexing, `ST_Intersects`, `ST_DWithin`)
+- Graph algorithms in production C++ codebases (pgRouting)
+- Data structures & algorithms in C++
 
-### Languages
+## Find me
 
-* C++
-* C
-* JavaScript
-* HTML
-* CSS
-
-### Frontend
-
-* React
-* Tailwind CSS
-
-### Backend
-
-* Node.js
-* Express.js
-
-### Database
-
-* MongoDB
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Postman
-*  Figma
+- GitHub: [@withaman69](https://github.com/withaman69)
+https://www.linkedin.com/in/aman-kumar-singh-a5158a345/
 
 ---
 
-## Projects
-
-### AI Career Mentor
-
-A platform designed to help students navigate their learning journey with structured roadmaps, career guidance, project recommendations, and interview preparation resources.
-
-### Weather Application
-
-A responsive weather application using live APIs to provide real-time weather information with location-based search.
-
-### More Projects
-
-Additional projects and experiments can be found in my repositories.
-
----
-
-## Learning Journey
-
-I believe in building a strong foundation before chasing trends. My current roadmap focuses on:
-
-* Mastering DSA and problem-solving
-* Building production-ready full-stack applications
-* Contributing to open-source projects
-* Understanding software engineering best practices
-* Preparing for internship and developer opportunities
-
----
-
-## Goals
-
-### 2026
-
-* Strengthen DSA fundamentals
-* Build multiple full-stack projects
-* Make consistent open-source contributions
-
-### 2027
-
-* Apply for Google Summer of Code
-* Contribute to major open-source organizations
-* Secure software engineering internship opportunities
-
----
-
-## GitHub Activity
-
-I use GitHub to document my learning, share projects, and track progress over time. Every repository represents a step forward in my development journey.
-
----
-
-## Connect
-
-* LinkedIn: www.linkedin.com/in/aman-kumar-singh-a5158a345
-* Email: amansingh.aa4654@gmail.com
-
----
-
-"Consistency compounds. Small improvements every day lead to significant results over time."
-
-
+*Coming from a Civil Engineering background rather than a traditional CS path — using that domain knowledge to work on real infrastructure and geospatial problems.*
